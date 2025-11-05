@@ -1,13 +1,12 @@
 # 👋 Hi, I'm Ehsan Assadi  
 
 🎓 **MSc Artificial Intelligence Student** | **BSc Cybersecurity Graduate**  
-💻 Passionate about combining AI, Security, and Front-End Development to build secure and intelligent solutions.  
+💻 Passionate about combining AI, cybersecurity, and Front-End Development to build secure and intelligent solutions.  
 
 ---
 
 ### 🔗 Connect with Me  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ehsan_Assadi-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/ehsan-assadi-302091227)  
-[![GitHub](https://img.shields.io/badge/GitHub-Ehsanassdi-black?style=for-the-badge&logo=github)](https://github.com/Ehsanassdi)
 
 ---
 
